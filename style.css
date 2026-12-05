@@ -1,0 +1,88 @@
+.con{
+    display: flex;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+.lo{
+    width: 80px;
+    margin-left: 30px;
+}
+
+
+.sp{
+    margin-top: 30px;
+}
+.sp:hover{
+    text-decoration: underline  rgb(40, 40, 255);
+    cursor: pointer;
+}
+
+
+.loo{
+    width: 20px;
+    height: 20px;
+    margin-top: 20px;
+    border-radius: 100px;
+}
+
+
+.ma{
+    font-family: 'popins', sans-serif;
+    font-size: 25px;
+    margin-left: 60px;
+}
+
+
+.tu{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.a1{
+    color: rgb(40, 115, 255);
+}
+.a1:hover{
+    color: rgb(40, 40, 255);
+}
+
+.con2{
+    display: flex;
+}
+
+
+.r{
+    border-radius: 30px;
+    padding: 5px;
+    font-size: 10px;
+    color: rgb(40, 115, 255);
+    border: solid rgb(40,115,255);
+    cursor: pointer;
+}
+
+
+.con3{
+    background-color: rgb(239, 239, 239);
+    /* padding: -1px; */
+}
+
+
+.small{
+    width: 100px;
+    height: 100px;
+    margin-left: 80px;
+    margin-top: 40px;
+}
+
+
+
+.tui{
+    background-color: rgb(244, 255, 42);
+    padding: 3px;
+    width: 38px;
+    border-radius: 30px;
+    border: solid black;
+    color: black;
+    font-weight: bold;
+}
